@@ -1,0 +1,5 @@
+node_modules/
+dist/
+enquiries.jsonl
+applications.jsonl
+.DS_Store

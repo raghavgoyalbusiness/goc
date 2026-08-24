@@ -1,0 +1,12 @@
+{
+  "name": "goc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Corporate website for Goyal Group of Companies (GOC), Delhi.",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node build.js && node server.js",
+    "serve": "node server.js"
+  },
+  "engines": { "node": ">=18" }
+}
